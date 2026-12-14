@@ -1,0 +1,217 @@
+/* =========================================
+   Bhargav Pathaneni — UX Portfolio
+   Dark theme — clean, minimalist, cool tones
+   Fonts: Inter (titles), Open Sans (body)
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap');
+
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #f1f5f9;
+  background-color: #0f172a; /* deep slate base */
+}
+
+/* ---------- Titles (Inter) ---------- */
+h1, h2, h3, .hero .title, .card-tag {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ---------- Layout ---------- */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 80px 0;
+}
+
+section:nth-of-type(even) {
+  background-color: #1e293b; /* subtle color blocking */
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  text-align: center;
+  padding: 100px 0 60px;
+  background-color: #1e293b;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+  color: #f1f5f9;
+}
+
+.hero .title {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #60a5fa; /* blue accent */
+  margin-bottom: 16px;
+}
+
+.hero .tagline {
+  font-size: 1rem;
+  color: #94a3b8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ---------- About ---------- */
+.about h2,
+.case-studies h2,
+.contact h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #f1f5f9;
+}
+
+.about p {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about strong {
+  color: #60a5fa;
+}
+
+/* ---------- Case Studies ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(96, 165, 250, 0.15);
+  border-color: #60a5fa;
+}
+
+.card-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #c084fc; /* violet accent */
+  background: #3b0764;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #f1f5f9;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+/* ---------- Contact ---------- */
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+  max-width: 600px;
+  margin: 0 auto 32px;
+}
+
+.contact-links {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.contact-link:nth-child(1) {
+  background-color: #22c55e; /* green */
+}
+
+.contact-link:nth-child(2) {
+  background-color: #3b82f6; /* blue */
+}
+
+.contact-link:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  text-align: center;
+  padding: 32px 0;
+  font-size: 0.85rem;
+  color: #64748b;
+  border-top: 1px solid #334155;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+
+  .hero .title {
+    font-size: 1.1rem;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    align-items: center;
+  }
+}
